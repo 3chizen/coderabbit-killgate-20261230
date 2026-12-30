@@ -1,0 +1,5 @@
+reviews:
+  auto_approvals:
+    enabled: false
+chat:
+  allow_non_org_members: true
